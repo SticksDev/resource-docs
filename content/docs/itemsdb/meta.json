@@ -1,0 +1,4 @@
+{
+  "title": "ItemsDB",
+  "pages": ["setup", "data-persistence", "admin-ui", "client-sync", "exports"]
+}
